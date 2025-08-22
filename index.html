@@ -543,6 +543,164 @@
             margin-right: 0;
         }
         
+            
+        .advantages-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .advantages-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="50" cy="50" r="0.5" fill="%23ffffff" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #2c5aa0;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #2c5aa0, #17a2b8);
+            border-radius: 2px;
+        }
+        
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #6c757d;
+            margin-bottom: 3rem;
+            font-weight: 400;
+        }
+        
+        .advantage-card {
+            background: #fff;
+            padding: 2.5rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.8);
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .advantage-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #2c5aa0, #17a2b8);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .advantage-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .advantage-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(44, 90, 160, 0.15);
+        }
+        
+        .advantage-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #2c5aa0 0%, #17a2b8 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem auto;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+        
+        .advantage-card:hover .advantage-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 25px rgba(44, 90, 160, 0.3);
+        }
+        
+        .advantage-icon i {
+            font-size: 2rem;
+            color: #fff;
+            transition: all 0.3s ease;
+        }
+        
+        .advantage-card:hover .advantage-icon i {
+            transform: scale(1.1);
+        }
+        
+        .advantage-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #2c5aa0;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+        
+        .advantage-description {
+            color: #6c757d;
+            line-height: 1.6;
+            font-size: 0.95rem;
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+        }
+        
+        .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .advantage-card {
+                padding: 2rem 1.5rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .advantages-section {
+                padding: 60px 0;
+            }
+        }
+        
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+        }
+        
+        .col-advantage {
+            display: flex;
+            flex-direction: column;
+        }
     </style>
 </head>
 <body>
@@ -837,7 +995,115 @@
             </div>
         </div>
     </section>
-
+ <section id="advantages" class="advantages-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">مزايانا الرئيسية</h2>
+                <p class="section-subtitle">لماذا تختار خدمات التمريض المنزلي لدينا</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-user-nurse"></i>
+                        </div>
+                        <h3 class="advantage-title">تمريض متخصص وعالي الجودة</h3>
+                        <p class="advantage-description">فريق من الممرضين والممرضات المؤهلين والمدربين في مختلف التخصصات الصحية لتقديم رعاية شاملة ومتميزة.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <h3 class="advantage-title">خدمات مخصصة لكل حالة</h3>
+                        <p class="advantage-description">تصميم برامج رعاية مخصصة لكل مريض حسب حالته الصحية واحتياجاته الفردية لضمان أفضل النتائج.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <h3 class="advantage-title">تقنيات حديثة في الرعاية</h3>
+                        <p class="advantage-description">استخدام التكنولوجيا في مراقبة الحالة الصحية للمرضى مثل الأجهزة الذكية والتطبيقات لمتابعة الحالة عن بعد.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="advantage-title">دعم 24/7</h3>
+                        <p class="advantage-description">توفير الدعم المتواصل للعملاء مع إمكانية الحصول على المساعدة في أي وقت من خلال قنوات متعددة.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="advantage-title">رعاية شاملة ومتكاملة</h3>
+                        <p class="advantage-description">الاهتمام بكل جوانب صحة المريض، بما في ذلك الرعاية الجسدية والنفسية والاجتماعية لضمان التعافي الكامل.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3 class="advantage-title">خبرة طويلة في المجال</h3>
+                        <p class="advantage-description">تقديم خدمات متميزة بناءً على سنوات من الخبرة والتخصص في التمريض المنزلي مع التزام بأفضل مستوى رعاية.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h3 class="advantage-title">سرعة الاستجابة والمرونة</h3>
+                        <p class="advantage-description">القدرة على التكيف مع احتياجات المرضى المتغيرة بسرعة وتقديم حلول فورية وفعالة.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h3 class="advantage-title">أسعار تنافسية</h3>
+                        <p class="advantage-description">تقديم خدمات عالية الجودة بأسعار مناسبة، مما يجعل الرعاية الصحية المنزلية في متناول الجميع.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="advantage-title">مؤسسة مرخصة</h3>
+                        <p class="advantage-description">نعمل وفقاً لأعلى المعايير القانونية والصحية، حيث أن شركتنا مرخصة رسمياً من الجهات المختصة.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 col-advantage">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="advantage-title">كوادر مدربة</h3>
+                        <p class="advantage-description">يتم اختيار الكوادر الطبية بعناية فائقة، حيث جميعهم حاصلون على تدريب مكثف ومستمر لضمان أفضل رعاية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     <!-- Footer -->
     <footer id="contact" class="footer">
         <div class="container">
@@ -851,13 +1117,17 @@
                         <a href="https://www.instagram.com/alsakeena.homecare?igsh=MTczOHVtaW1rMXZkcg==" class="social-icon"  target="_blank"><i class="fab fa-instagram"></i></a>
                         <!-- <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a> -->
                     </div>
+                    <h3 class="footer-title">للتقديم علي وظيفه <a href="https://wa.me/00962785867300" target="_blank">اضغط هنا</a></h3>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4">
                     <h3 class="footer-title">معلومات التواصل</h3>
                     <ul class="footer-links">
                         <li><i class="fas fa-map-marker-alt"></i>عمان/شارع المدينة المنورة/جانب مستشفى ابن الهيثم</li>
                         <li><i class="fas fa-phone"></i><a href="tel:+966512345678">00962785867300</a></li>
-                        <li><i class="fas fa-envelope"></i><a href="mailto:info@alsakina-nursing.com">info@alsakina-nursing.com</a></li>
+                      <li><i class="fas fa-phone"></i><a href="tel:+962795105757">0795105757</a></li>
+                        <!-- <li><i class="fas fa-envelope"></i><a href="mailto:info@alsakina-nursing.com">info@alsakina-nursing.com</a></li> -->
+                        <li><i class="fas fa-envelope"></i><a href="mailto:Alsakeenah@hotmail.com">Alsakeenah@hotmail.com</a></li>
+
                         <li><i class="fas fa-clock"></i>خدمات طوارئ 24/7</li>
                     </ul>
                 </div>
